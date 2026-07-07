@@ -9,4 +9,3 @@ venv/
 *.tfstate
 *.tfstate.backup
 .terraform/
-EOF
